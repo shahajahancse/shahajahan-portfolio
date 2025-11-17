@@ -1,0 +1,92 @@
+
+{
+  "personal": {
+    "name": "MD. AHADUZZAMAN",
+    "title": "Aspiring Software Engineer",
+    "phone": "+880-1737155233",
+    "email": "ahaduzzamanapon@gmail.com",
+    "github": "https://github.com/ahaduzzamanapon",
+    "linkedin": "https://www.linkedin.com/in/ahaduzzamanapon/",
+    "location": "Magura Kishorgonj, Nilphamari, Rangpur, Bangladesh",
+    "summary": "Skilled Software Engineer with hands-on experience in Laravel and PHP, specializing in building scalable, high-performance web applications. Passionate about clean code, problem-solving, and contributing to impactful tech solutions"
+  },
+  "projects": [
+    {
+      "title": "Document Management System",
+      "description": "A web app for efficient document storage and secure sharing for Bangladesh National Parliament.",
+      "imageUrl": "assets/document.png",
+      "link": "http://parliament-document.mysoftheaven.com/",
+      "technologies": ["Laravel", "PHP", "MySQL", "Bootstrap"],
+      "credentials": {
+        "username": "110100127",
+        "password": "12345678"
+      }
+    },
+    {
+      "title": "E-Commerce website",
+      "description": "Developed and maintained a responsive e-commerce website with secure payment integration, product management, and user-friendly UI to enhance the shopping experience.",
+      "imageUrl": "assets/Screenshot_2025-05-20-22-56-16-795_com.android.chrome-edit.jpg",
+      "link": "https://rsadora.com/",
+      "technologies": ["Laravel", "PHP", "MySQL", "Bootstrap"],
+      "credentials": {
+        "username": "admin@admin.com",
+        "password": "password"
+      }
+    },
+    {
+      "title": "Board of Non-Formal Education Certificate Generator",
+      "description": "A certificate generator application for the Board of Non-Formal Education.",
+      "imageUrl": "assets/bonfe.png",
+      "link": "https://bonfe.mysoftheaven.com",
+      "technologies": ["Laravel", "PHP", "JavaScript", "MySQL"],
+      "credentials": {
+        "username": "admin@admin.com",
+        "password": "12345678"
+      }
+    },
+    {
+      "title": "Smart HR (Corporate Office)",
+      "description": "End-to-end HR management system with inventory and lunch management capabilities.",
+      "imageUrl": "assets/hrsheba.png",
+      "link": "https://demo1.hrsheba.com/",
+      "technologies": ["Laravel", "PHP", "MySQL", "jQuery"],
+      "credentials": {
+        "username": "super_admin",
+        "password": "12345678"
+      }
+    },
+    {
+      "title": "Smart Care (School Management)",
+      "description": "Multi-role school management system with comprehensive user functionalities.",
+      "imageUrl": "assets/school.png",
+      "link": "http://demo-school.mysoftheaven.com/login",
+      "technologies": ["Laravel", "PHP", "MySQL", "JavaScript"],
+      "credentials": {
+        "username": "admin@admin.com",
+        "password": "12345678"
+      }
+    },
+    {
+      "title": "HR Payroll (Garments Payroll System)",
+      "description": "Multi-role payroll system specifically designed for garment industry.",
+      "imageUrl": "assets/hrpayroll.png",
+      "link": "https://hrseba.mysoftheaven.com",
+      "technologies": ["Laravel", "PHP", "MySQL", "Bootstrap"],
+      "credentials": {
+        "username": "payroll",
+        "password": "12345678"
+      }
+    },
+    {
+      "title": "Salesman (POS)",
+      "description": "Point-of-sale system with multi-role functionality for retail businesses.",
+      "imageUrl": "assets/salesman.png",
+      "link": "https://salesman.mysoftheaven.com",
+      "technologies": ["Laravel", "PHP", "MySQL", "jQuery"],
+      "credentials": {
+        "username": "admin",
+        "password": "12345678"
+      }
+    }
+  ]
+}
